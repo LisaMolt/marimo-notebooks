@@ -17,6 +17,8 @@ def _(mo):
     #Willkommen zum Python Tutorium
 
     Alle Aufgaben werden hier im Marimo Notebook bearbeitet.
+
+    Manchmal ist dir Code schon vorgegeben, der allerdings mit # auskommentiert ist. Du kannst diesen Code einfach verwenden indem du den # entfernst.
     """)
     return
 
@@ -32,13 +34,13 @@ def _(mo):
 
 @app.cell
 def _():
-    #Probiere das System einmal aus
-    name = input("Wie heißt du?")
-    modul = input("Was ist dein Lieblingmodul?")
-    alter = input("Wie alt bist du?")
-    print("Hallo " + name)
-    print(f"Dein Lieblingsfach ist {modul}")
-    print("Du bist", alter, "Jahre alt")
+    #Probiere das System einmal aus, du musst nur die # unten entfernen
+    #name = input("Wie heißt du?")
+    #modul = input("Was ist dein Lieblingmodul?")
+    #alter = input("Wie alt bist du?")
+    #print("Hallo " + name)
+    #print(f"Dein Lieblingsfach ist {modul}")
+    #print("Du bist", alter, "Jahre alt")
     return
 
 
@@ -76,6 +78,11 @@ def _(mo):
 
     Tipp: Mit dem %-Operator können wir den Rest einer Division bestimmen.
     """)
+    return
+
+
+@app.cell
+def _():
     return
 
 
@@ -125,13 +132,13 @@ def _(mo):
 
 @app.cell
 def _():
-    #Ergänze den Code:
-    zahl1 = int(input("Deine 1.Zahl"))
-    zahl2 = int(input("Deine 2.Zahl"))
-    operator = input("Dein Operator: + - * /")
+    #Ergänze den Code, entferne zunächst die # unten:
+    #zahl1 = int(input("Deine 1.Zahl"))
+    #zahl2 = int(input("Deine 2.Zahl"))
+    #operator = input("Dein Operator: + - * /")
 
-    if operator == "+":
-        print(zahl1+zahl2)
+    #if operator == "+":
+    #    print(zahl1+zahl2)
     #???
     return
 
@@ -222,6 +229,11 @@ def _(mo):
     return
 
 
+@app.cell
+def _():
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
@@ -239,15 +251,15 @@ def _(mo):
 
 @app.cell
 def _():
-    # Ergänze den Code:
+    # Ergänze den Code, entferne zunächst die # unten:
 
     def ist_palindrom(wort):
         wort = wort.lower()
         #???
 
-    eingabe = input("Gib ein Wort ein: ")
-    result = ist_palindrom(eingabe)
-    print(result)
+    #eingabe = input("Gib ein Wort ein: ")
+    #result = ist_palindrom(eingabe)
+    #print(result)
     return
 
 
@@ -295,19 +307,17 @@ def _(mo):
     return
 
 
-app._unparsable_cell(
-    r"""
+@app.cell
+def _():
     #Ergänze den Code:
     zahlen = [4, 8, 15, 16, 23, 42]
 
     #???
 
-    print("Minimum:", #??? )
-    print("Maximum:", #???)
-    print("Durchschnitt:", #??? )
-    """,
-    name="_"
-)
+    print("Minimum:",  )
+    print("Maximum:", )
+    print("Durchschnitt:", )
+    return
 
 
 @app.cell(hide_code=True)
@@ -457,7 +467,9 @@ def _(mo):
 
 app._unparsable_cell(
     r"""
-    #Ergänze den Code:
+    #Ergänze den Code, zunächst wir dir eine Fehlermeldung angezeigt, wenn du den Code allerdings richtig ergänzt, kannst du ihn ganz normal ausführen:
+
+    #Sollte die Aufgabe zu schwer sein, kannst du dir den Code aus der Musterlösung kopieren, einmal ausprobieren und versuchen nachzuvollziehen, was die verschiedenen Befehle machen
 
     # Spielfeld wird erzeugt
     feld = [" ", " ", " ",
@@ -494,7 +506,7 @@ app._unparsable_cell(
         ]
 
         # Durchlaufe alle Gewinnkombinationen
-        for k in #???:
+        for k in kombinationen:
 
             # Prüfe, ob alle drei Felder gleich und nicht leer sind
             if #???:
